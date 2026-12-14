@@ -141,6 +141,7 @@ const MENU_TREE = [
           { id: "social-facebook-search",  title: "Facebook Search" },
           { id: "social-reddit-search",    title: "Reddit Search" },
           { id: "social-google-dork",      title: "Google Dork" },
+          { id: "social-usersearch",       title: "UserSearch (manual entry)" },
         ]
       },
     ]
@@ -257,6 +258,7 @@ const URL_MAP = {
   "social-facebook-search": a => `https://www.facebook.com/search/top/?q=${a}`,
   "social-reddit-search":   a => `https://www.reddit.com/search/?q=${a}`,
   "social-google-dork":     a => `https://www.google.com/search?q=%22${encodeURIComponent(a)}%22`,
+  "social-usersearch":      () => "https://usersearch.com/",
 
   // Encode / Decode
   "encode-cyberchef": a => `https://gchq.github.io/CyberChef/#input=${btoa(a)}`,

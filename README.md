@@ -27,9 +27,11 @@ Select any text (IP, domain, hash, CVE, email, username…) and right-click to i
 | **🛡️ Vulnerability / CVE** | NIST NVD, CIRCL, Sploitus, Vulmon, FortiGuard, Exploit-DB, CVE Details |
 | **🦠 Hash / Malware** | VirusTotal, MalShare, Hybrid Analysis, MalwareBazaar, Triage |
 | **✉️ Email** | Have I Been Pwned, Hunter.io, Epieos |
-| **👤 Social / OSINT** | X (Twitter), GitHub, Facebook, Instagram, LinkedIn, Reddit + Search |
+| **👤 Social / OSINT** | X (Twitter), GitHub, Facebook, Instagram, LinkedIn, Reddit + Search, UserSearch (manual entry) |
 | **🧰 Encode / Decode** | CyberChef, DenCode, Base64 |
 | **🕵️ Threat Intelligence** | AlienVault OTX, Pulsedive, ThreatFox |
+
+**UserSearch (manual entry):** Opens the [UserSearch homepage](https://usersearch.com/) without sending the selected text or link. Enter a username, email or phone manually to research integrated public and premium data in one professional platform. Some username searches need no account; full access requires an approved professional account (18+), and premium data is paid.
 
 ### 🚀 Popup Quick Actions
 
